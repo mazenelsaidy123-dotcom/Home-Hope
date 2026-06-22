@@ -1,0 +1,387 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contanier {
+    width: 90%;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    color: white;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 80px;
+    color: rgb(255, 255, 255);
+}
+
+#HOME {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("../img/1-contact.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 58vh;
+
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 80px;
+}
+
+.num-home-sec {
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 1px solid white;
+    transition: background-color .5s ease, border .5s ease;
+}
+
+.num-home-sec:hover {
+    background-color: #0E5735;
+    border: 1px solid #0E5735;
+}
+
+.navBar .icon {
+    width: 5%;
+}
+
+.navBar .icon img {
+    width: 100%;
+}
+
+h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 83.2px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.content-home-section {
+    width: 50%;
+    height: 50vh;
+    display: flex;
+    margin: auto;
+    margin-top: 25px;
+}
+
+.content-h1 {
+
+    margin: 15px auto;
+}
+
+.possible {
+    font-family: "DM Sans", sans-serif;
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 70.2px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
+
+.middle-about {
+    margin-top: 7%;
+}
+
+.big-input{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    margin: 50px auto;
+    gap: 40px;
+     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+input {
+    padding: 18px 20px;
+    font-size: 17px;
+    width: 88dvh;
+    background-color: #FAFAFA;
+    border: 2px solid #DBDBDB;
+    border-radius: 7px;
+    transition: border .3s ease;
+}
+
+input:hover {
+    border: 2px solid #0E5735;
+}
+
+textarea {
+    color: #757575;
+    padding: 15px;
+    background-color: #FAFAFA;
+    border: 2px solid #DBDBDB;
+    border-radius: 7px;
+    width: 88dvh;
+    height: 15dvh;
+    resize: vertical;
+    transition: border .3s ease;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: rgb(0, 0, 0);
+}
+
+textarea:hover {
+    border: 2px solid #0E5735;
+}
+
+.send {
+    background-color: #137547;
+    border-radius: 8px;
+    padding: 10px 15px;
+    border: none;
+    margin-top: 25px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+    color: rgb(255, 255, 255);
+    transition: background-color .2s ease;
+}
+
+.send:hover {
+    background-color: #2A8259;
+}
+
+.person {
+    background-color: #EAF3EE;
+
+    overflow: hidden;
+}
+
+.hero-person h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 70.2px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+
+}
+
+.hero-person {
+    margin-top: 7%;
+}
+
+.flex-foooorm-left {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.e-mail span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.e-mail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.phooone {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.LOCATION {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.phooone span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.LOCATION span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.e-mail p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.phooone p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.LOCATION p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.MIDIA {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.MIDIA span {
+    background-color: #0E5735;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 50%;
+}
+
+.flexxxxx {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5%;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
+}
+
+.flex-foooorm-right{
+display: flex;
+flex-wrap: wrap;
+flex-direction: column;
+gap: 15px;
+width: 47%;
+}
+
+.pre-foot p{
+font-family: "DM Sans", sans-serif;
+font-size: 24px;
+font-weight: 400;
+line-height: 43px;
+color: rgb(0, 0, 0);
+width: 100%;
+}
+
+.pre-foot span{
+font-weight: bold;
+}
+
+.flex-footer{
+
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+padding: 25px 40px;
+/* background-color: aqua; */
+position: relative;
+}
+
+.flex-footer ul li a{
+color: #000000;
+}
+
+.flex-footer .icon-img{
+width: 5%;
+/* background-color: #0E5735; */
+position: absolute;
+left: 48%;
+}
+.flex-footer .icon-img img{
+width: 100%;
+}
+
+.pre-footer p{
+font-family: "DM Sans", sans-serif;
+font-size: 17px;
+font-weight: 400;
+line-height: 37.8px;
+color: rgb(0, 0, 0);
+}
+
+/* --- الكود الشامل للـ Responsive --- */
+
+/* 1. التابلت والشاشات المتوسطة (أقل من 992px) */
+@media (max-width: 992px) {
+    .navBar { padding: 25px 20px !important; }
+    .content-home-section, .big-input, .possible { width: 80% !important; }
+    .flexxxxx { justify-content: center !important; gap: 40px !important; }
+    .flex-foooorm-right { width: 80% !important; }
+}
+
+/* 2. الموبايل (أقل من 768px) - ده اللي بيظبط كل حاجة */
+@media (max-width: 768px) {
+    /* النافبار */
+    .navBar { flex-direction: column !important; padding: 20px !important; }
+    .navBar .icon { width: 15% !important; margin-bottom: 15px !important; }
+    .navBar ul { flex-direction: column !important; gap: 10px !important; }
+    .navBar ul li a { line-height: 40px !important; }
+
+    /* العناوين والسكاشن */
+    h1 { font-size: 45px !important; line-height: 50px !important; }
+    .possible { width: 95% !important; font-size: 28px !important; }
+    
+    /* الفورم */
+    .big-input { width: 95% !important; margin-top: 30px !important; padding: 15px !important; }
+    input, textarea { width: 100% !important; }
+    
+    /* سكشن العمل (flexxxxx) */
+    .flexxxxx { flex-direction: column !important; text-align: center !important; padding: 20px !important; }
+    .flex-foooorm-right { width: 95% !important; }
+    
+    /* الفوتر */
+    .flex-footer { flex-direction: column !important; gap: 20px !important; padding: 20px !important; }
+    .flex-footer .icon-img { 
+        position: static !important; 
+        width: 15% !important; 
+        order: -1 !important; 
+        margin: 0 auto !important; 
+    }
+}
+
+/* 3. الموبايل الصغير (أقل من 576px) */
+@media (max-width: 576px) {
+    h1 { font-size: 32px !important; }
+    .hero-person h3 { font-size: 24px !important; line-height: 35px !important; }
+    .navBar .icon { width: 30% !important; }
+}

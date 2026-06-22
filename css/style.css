@@ -1,0 +1,727 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contanier {
+    width: 90%;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    color: white;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 80px;
+    color: rgb(255, 255, 255);
+}
+
+#HOME {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4)), url("../img/1-home.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 80vh;
+    background-attachment: fixed;
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 80px;
+}
+
+.num-home-sec {
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 1px solid white;
+    transition: background-color .5s ease, border .5s ease;
+}
+
+.num-home-sec:hover {
+    background-color: #0E5735;
+    border: 1px solid #0E5735;
+}
+
+.navBar .icon {
+    width: 5%;
+}
+
+.navBar .icon img {
+    width: 100%;
+}
+
+h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 83.2px;
+    color: rgb(255, 255, 255);
+}
+
+.content-home-section {
+    width: 50%;
+    height: 50vh;
+    display: flex;
+    margin: auto;
+    margin-top: 25px;
+}
+
+.content-h1 {
+    text-align: center;
+    margin: auto;
+}
+
+.content-h1 button {
+    margin-top: 35px;
+    background-color: #137547;
+    border: none;
+    padding: 17px 50px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: background-color .5s ease;
+}
+
+.content-h1 button:hover {
+    background-color: #0E5735;
+}
+
+.header-california {
+    text-align: center;
+    margin-top: 8%;
+    position: relative;
+}
+
+.header-california p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    color: #000000
+}
+
+.header-california h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 70.2px;
+    color: rgb(0, 0, 0);
+    margin-top: 22px;
+}
+
+.header-california::after {
+    content: "";
+    position: absolute;
+    background-color: #137547;
+    width: 7%;
+    height: 2px;
+    left: 47%;
+    margin-top: 14px;
+}
+
+.cruds-california {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 5%;
+    width: 90%;
+    margin: 60px auto;
+    gap: 35px;
+}
+
+.crud-california {
+    width: 30%;
+    /* background-color: #0E5735; */
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.inner {
+    width: 100%;
+}
+
+.img-inner {
+    width: 100%;
+}
+
+.inner img {
+    width: 100%;
+    border-radius: 5px 5px 0px 0px ;
+    height: 65dvh;
+    object-fit: cover;
+}
+
+.content-inner {
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.content-inner h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 33.8px;
+    color: rgb(0, 0, 0);
+}
+
+.content-inner p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 36px;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+}
+
+.Ruth {
+    background-color: #EAF3EE;
+    overflow: hidden;
+}
+
+.ruth-home {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    padding: 50px 0px;
+
+}
+
+.img-ruth {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.img-ruth img {
+    width: 50%;
+    border-radius: 50%;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.img-ruth h4 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 4px;
+}
+
+.img-ruth span {
+    color: #137547;
+    font-size: 10px;
+}
+
+.content-ruth {
+    width: 45%;
+}
+
+.content-ruth p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button-ruth {
+    margin: 35px 0px;
+}
+
+.button-ruth button {
+    padding: 18px 35px;
+    color: #000000;
+    background-color: #EAF3EE;
+    border: black 2px solid;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 18px;
+    border-radius: 8px;
+    transition: background-color .4s ease, color .4s ease, border .4s ease;
+}
+
+.button-ruth button:hover {
+    background-color: #0E5735;
+    color: white;
+    border: #0E5735 2px solid;
+}
+
+.WELCOME {
+    margin-top: 8%;
+}
+
+.Dragos-home {
+    display: flex;
+    flex-wrap: wrap;
+    /* background-color: #137547; */
+    position: relative;
+}
+
+.curd-Dragos {
+    width: 30%;
+    margin: auto;
+    text-align: center;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+      border-radius: 8px;
+}
+
+
+.img-dragos-home {
+    width: 100%;
+    margin: auto;
+}
+
+.img-dragos-home img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px 8px 0px 0px;
+}
+
+.content-drog{
+padding: 15px;
+}
+
+
+.curd-Dragos h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 42px;
+    color: rgb(0, 0, 0);
+    margin-top: 25px;
+}
+
+.curd-Dragos p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.4px;
+    color: rgb(0, 0, 0);
+    width: 40%;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.det-home {
+    width: 44%;
+}
+
+.det-home span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    color: rgb(0, 0, 0);
+}
+
+.det-home h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 58px;
+    color: rgb(0, 0, 0);
+    margin-top: 25px;
+    margin-bottom: 28px;
+}
+
+.det-home p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+.pre-drog {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.pre-drog span {
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+
+.button-drag {
+ display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* background-color: #0E5735; */
+    margin-top: 50px;
+}
+
+.button-drag .button1 {
+    background-color: #137547;
+    color: white;
+    padding: 20px 40px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    border: none;
+    transition: background-color .3s ease;
+}
+
+.button-drag .button1:hover {
+    background-color: #0E5735;
+}
+
+.button-drag .button2 {
+    background-color: white;
+    color: black;
+    padding: 18px 40px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    border: 2px solid black;
+    border-radius: 8px;
+    transition: all .3s ease;
+}
+
+.button-drag .button2:hover {
+    background-color: #137547;
+    border: 2px #137547 solid;
+    color: white;
+}
+
+.Insert {
+    margin-top: 7%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("../img/7-home.jpg");
+    height: 70dvh;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-attachment: fixed;
+}
+
+.insert-section {
+    color: white;
+    height: 70dvh;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.insert-section h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 67px;
+    font-weight: 400;
+    line-height: 83.2px;
+    color: rgb(255, 255, 255);
+}
+
+.insert-section p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 38px;
+    color: rgb(255, 255, 255);
+    width: 75%;
+}
+
+.insert-section button {
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border: 2px solid white;
+    padding: 20px 43px;
+    margin-top: 25px;
+    border-radius: 8px;
+    transition: background-color .3s ease, border .3s ease;
+}
+
+.insert-section button:hover {
+    background-color: #0E5735;
+    border: #0E5735 2px solid;
+}
+
+.flex-footer{
+
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+padding: 25px 40px;
+/* background-color: aqua; */
+/* position: relative; */
+}
+
+.flex-footer ul li a{
+color: #000000;
+}
+
+.flex-footer .icon-img{
+width: 5%;
+/* background-color: #0E5735; */
+position: absolute;
+left: 48%;
+}
+.flex-footer .icon-img img{
+width: 100%;
+}
+
+.pre-footer p{
+font-family: "DM Sans", sans-serif;
+font-size: 17px;
+font-weight: 400;
+line-height: 37.8px;
+color: rgb(0, 0, 0);
+}
+
+/* ==========================================================================
+   Home-Hope Professional Media Queries (100% Responsive & Clean)
+   ========================================================================== */
+
+/* 1. الشاشات المتوسطة والكبيرة (أجهزة اللابتوب والشاشات الأصغر من 1200 بكسل) */
+@media (max-width: 1200px) {
+    .contanier {
+        width: 92%;
+    }
+    .navBar {
+        padding: 25px 40px; /* تقليل البادينج الجانبي للهيدر */
+    }
+    .header-california::after {
+        left: 46.5%;
+    }
+}
+
+/* 2. شاشات التابلت والأيباد (أصغر من 992 بكسل) */
+@media (max-width: 992px) {
+    /* سكشن الهوم الرئيسي */
+    h1 {
+        font-size: 48px;
+        line-height: 60px;
+    }
+    .content-home-section {
+        width: 75%;
+    }
+
+    /* سكشن المشاكل (California) */
+    .crud-california {
+        width: 48%; /* الكروت تظهر 2 جنب بعض بدل 3 عشان متتزحمش */
+    }
+    .inner img {
+        height: 45dvh; /* تقليل طول صور الكروت لتناسب التابلت */
+    }
+
+    /* سكشن Ruth */
+    .content-ruth {
+        width: 75%;
+    }
+
+    /* سكشن Welcome (Dragos) */
+    .curd-Dragos {
+        width: 45%;
+    }
+    .det-home {
+        width: 50%;
+    }
+    .det-home h2 {
+        font-size: 32px;
+        line-height: 44px;
+    }
+    .det-home p, .pre-drog span {
+        font-size: 19px;
+        line-height: 32px;
+    }
+
+    /* سكشن Insert Call to Action */
+    .insert-section {
+        width: 80%;
+    }
+    .insert-section h3 {
+        font-size: 48px;
+        line-height: 60px;
+    }
+}
+
+/* 3. شاشات التابلت الصغيرة والموبايلات الكبيرة (أصغر من 768 بكسل) */
+@media (max-width: 768px) {
+    /* الهيدر والناڤ بار */
+    .navBar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+    }
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    a {
+        line-height: 30px;
+    }
+
+    /* سكشن المشاكل (California) */
+    .crud-california {
+        width: 100%; /* الكروت تترتب عمودياً بالكامل */
+    }
+    .inner img {
+        height: 55dvh;
+    }
+
+    /* سكشن Welcome (Dragos) - الحل الجذري لمنع خروج الأزرار */
+    .Dragos-home {
+        flex-direction: column; /* قلب السكشن عمودياً */
+        gap: 40px;
+    }
+    .curd-Dragos, .det-home {
+        width: 100%; /* كل كارت ياخد العرض الكامل للشاشة */
+        text-align: center;
+    }
+    .img-dragos-home {
+        width: 50%;
+    }
+    .curd-Dragos p {
+        width: 80%;
+    }
+    .button-drag {
+        justify-content: center; /* سنترة الأزرار في المنتصف */
+        margin-top: 30px;
+    }
+
+
+    .Insert, .insert-section {
+        height: auto;
+        min-height: 50vh;
+    }
+
+    .flex-footer {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+    .flex-footer ul {
+        justify-content: center;
+    }
+    .flex-footer .icon-img {
+        position: static; 
+        width: 15%;
+        margin: 10px auto;
+    }
+}
+
+
+@media (max-width: 576px) {
+   
+    #HOME {
+        height: auto;
+        padding: 60px 0;
+    }
+    h1 {
+        font-size: 32px;
+        line-height: 44px;
+    }
+    .content-home-section {
+        width: 100%;
+        height: auto;
+    }
+    .content-h1 button {
+        padding: 15px 35px;
+        width: 100%;
+    }
+
+    
+    .header-california h2, .insert-section h3 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+    .header-california::after {
+        width: 20%;
+        left: 40%;
+    }
+
+    
+    .content-ruth {
+        width: 100%;
+    }
+    .content-ruth p {
+        font-size: 18px;
+        line-height: 30px;
+    }
+    .button-ruth button {
+        width: 100%;
+    }
+
+    .img-dragos-home {
+        width: 75%;
+    }
+    .det-home h2 {
+        font-size: 24px;
+        line-height: 34px;
+    }
+    .det-home p, .pre-drog span {
+        font-size: 16px;
+        line-height: 28px;
+    }
+    .button-drag {
+        flex-direction: column; /* الأزرار تيجي تحت بعضها عشان العرض ميكفيش */
+        width: 100%;
+        gap: 15px;
+    }
+    .button-drag .button1, .button-drag .button2 {
+        width: 100%;
+        text-align: center;
+    }
+
+
+    .insert-section {
+        width: 100%;
+    }
+    .insert-section p {
+        font-size: 18px;
+        width: 100%;
+    }
+    .insert-section button {
+        width: 100%;
+    }
+    
+    /* الفوتر */
+    .flex-footer .icon-img {
+        width: 25%;
+    }
+}

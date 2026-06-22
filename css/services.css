@@ -1,0 +1,323 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contanier {
+    width: 90%;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    color: white;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 80px;
+    color: rgb(255, 255, 255);
+}
+
+#SERVICES {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("../img/1-services.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 55dvh;
+    text-align: center;
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 80px;
+}
+
+.num-about-sec {
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 1px solid white;
+    transition: background-color .5s ease, border .5s ease;
+}
+
+.num-about-sec:hover {
+    background-color: #0E5735;
+    border: 1px solid #0E5735;
+}
+
+.navBar .icon {
+    width: 5%;
+}
+
+.navBar .icon img {
+    width: 100%;
+}
+
+h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 78px;
+    font-weight: 400;
+    line-height: 98.8px;
+    color: rgb(255, 255, 255);
+    margin-top: 40px;
+
+}
+
+
+
+.WELCOME {
+    margin-top: 8%;
+}
+
+.Dragos-home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 45px;
+    max-width: 70%;
+    margin: 0 auto;
+}
+
+.curd-Dragos {
+    width: 35%;
+    margin-left: 0;
+}
+
+
+.img-dragos-home img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.curd-Dragos p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.4px;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+}
+
+.det-home {
+    width: 60%;
+
+}
+
+.det-home span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    color: rgb(0, 0, 0);
+}
+
+.det-home h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 36.4px;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.det-home p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+.pre-drog {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.pre-drog span {
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+
+.content-h1 button {
+
+    background-color: #137547;
+    border: none;
+    padding: 17px 50px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: background-color .5s ease;
+    margin-top: 15px;
+}
+
+.content-h1 button:hover {
+    background-color: #0E5735;
+}
+
+
+.Insert {
+    margin-top: 6%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("../img/2-services.jpg");
+    height: 70dvh;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-attachment: fixed;
+}
+
+.insert-section {
+    color: white;
+    height: 70dvh;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.insert-section h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 67px;
+    font-weight: 400;
+    line-height: 83.2px;
+    color: rgb(255, 255, 255);
+}
+
+.insert-section p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 38px;
+    color: rgb(255, 255, 255);
+    width: 75%;
+}
+
+.insert-section button {
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border: 2px solid white;
+    padding: 20px 43px;
+    margin-top: 25px;
+    border-radius: 8px;
+    transition: background-color .3s ease, border .3s ease;
+}
+
+.insert-section button:hover {
+    background-color: #0E5735;
+    border: #0E5735 2px solid;
+}
+
+.flex-footer{
+
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+padding: 25px 40px;
+/* background-color: aqua; */
+position: relative;
+}
+
+.flex-footer ul li a{
+color: #000000;
+}
+
+.flex-footer .icon-img{
+width: 5%;
+/* background-color: #0E5735; */
+position: absolute;
+left: 48%;
+}
+.flex-footer .icon-img img{
+width: 100%;
+}
+
+.pre-footer p{
+font-family: "DM Sans", sans-serif;
+font-size: 17px;
+font-weight: 400;
+line-height: 37.8px;
+color: rgb(0, 0, 0);
+}
+
+/* ==========================================================================
+   الميديا كويري الكاملة والشاملة (Comprehensive Responsive Design)
+   ========================================================================== */
+
+/* 1. للشاشات الكبيرة (لابتوب وشاشات عريضة) */
+@media (max-width: 1200px) {
+    .navBar { padding: 25px 40px; } /* تقليل الحشو عشان ميحصلش زحمة */
+    .Dragos-home { max-width: 90%; } /* إعطاء مساحة أكبر للعناصر */
+}
+
+/* 2. التابلت والشاشات المتوسطة (أقل من 992px) */
+@media (max-width: 992px) {
+    h1 { font-size: 56px; line-height: 70px; }
+    .insert-section h3 { font-size: 50px; }
+    .curd-Dragos { width: 45%; }
+    .det-home { width: 50%; }
+}
+
+/* 3. الموبايل والتابلت الصغير (أقل من 768px) - (هنا التغيير الجذري) */
+@media (max-width: 768px) {
+    /* النافبار يقلب عمودي */
+    .navBar { flex-direction: column; gap: 15px; }
+    .navBar ul { gap: 15px; flex-wrap: wrap; justify-content: center; }
+    
+    /* السكاشن تقلب لعمودي (الصور فوق والكلام تحت) */
+    .Dragos-home { flex-direction: column; gap: 30px; text-align: center; }
+    .curd-Dragos, .det-home { width: 100%; }
+    
+    /* الـ Insert Section */
+    .Insert { height: auto; padding: 40px 0; }
+    .insert-section { width: 90%; height: auto; }
+    
+    /* الفوتر (إلغاء الـ Absolute تماماً) */
+    .flex-footer { flex-direction: column; gap: 20px; padding: 20px; }
+    .flex-footer .icon-img { position: static; width: 15%; order: -1; } /* اللوجو فوق */
+    .flex-footer ul { flex-direction: column; gap: 10px; }
+}
+
+/* 4. الموبايل الضيق (أقل من 576px) */
+@media (max-width: 576px) {
+    h1 { font-size: 38px; line-height: 48px; }
+    .insert-section h3 { font-size: 32px; }
+    .insert-section p { font-size: 18px; width: 100%; }
+    .content-h1 button { width: 100%; padding: 15px; }
+    .img-dragos-home img { height: 300px; } /* تقليل طول الصورة في الموبايل */
+}

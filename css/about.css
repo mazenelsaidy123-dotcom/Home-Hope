@@ -1,0 +1,516 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contanier {
+    width: 90%;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    color: white;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 80px;
+    color: rgb(255, 255, 255);
+}
+
+#ABOUT {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url(../img/1-about.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 55dvh;
+
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 80px;
+}
+
+.num-about-sec {
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 1px solid white;
+    transition: background-color .5s ease, border .5s ease;
+}
+
+.num-about-sec:hover {
+    background-color: #0E5735;
+    border: 1px solid #0E5735;
+}
+
+.navBar .icon {
+    width: 5%;
+}
+
+.navBar .icon img {
+    width: 100%;
+}
+
+h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 76px;
+    font-weight: 400;
+    line-height: 98.8px;
+    color: rgb(255, 255, 255);
+    margin-top: 40px;
+}
+
+.content-home-section {
+    width: 50%;
+    height: 50vh;
+    display: flex;
+    margin: auto;
+    margin-top: 25px;
+}
+
+.content-h1 {
+    text-align: center;
+    margin: auto;
+}
+
+.content-h1 button {
+    margin-top: 35px;
+    background-color: #137547;
+    border: none;
+    padding: 17px 50px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: background-color .5s ease;
+}
+
+.content-h1 button:hover {
+    background-color: #0E5735;
+}
+
+.WELCOME {
+    margin-top: 8%;
+}
+
+.Dragos-home {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.curd-Dragos {
+    width: 47%;
+    text-align: center;
+}
+
+
+.img-dragos-home {
+    width: 60%;
+    margin: auto;
+}
+
+.img-dragos-home img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.curd-Dragos h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 42px;
+    color: rgb(0, 0, 0);
+    margin-top: 25px;
+}
+
+.curd-Dragos p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.4px;
+    color: rgb(0, 0, 0);
+    width: 40%;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.det-home {
+    width: 44%;
+}
+
+.det-home span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    color: rgb(0, 0, 0);
+}
+
+.det-home h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 58px;
+    color: rgb(0, 0, 0);
+    margin-top: 25px;
+    margin-bottom: 28px;
+}
+
+.det-home p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+.pre-drog {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.pre-drog span {
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+.WELCOME {
+    margin-top: 8%;
+}
+
+.Dragos1-home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.curd1-Dragos {
+    width: 45%;
+    text-align: center;
+}
+
+
+.img1-dragos-home {
+    width: 65%;
+    margin: auto;
+
+}
+
+.img1-dragos-home img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.curd1-Dragos h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 42px;
+    color: rgb(0, 0, 0);
+    margin-top: 25px;
+}
+
+.curd1-Dragos p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.4px;
+    color: rgb(0, 0, 0);
+    width: 40%;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.det1-home {
+    width: 42%;
+}
+
+.det1-home span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    color: rgb(0, 0, 0);
+}
+
+.det1-home h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 58px;
+    color: rgb(0, 0, 0);
+
+    margin-bottom: 28px;
+}
+
+.det1-home p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+.pre1-drog {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.pre1-drog span {
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    line-height: 37.8px;
+    color: rgb(0, 0, 0);
+}
+
+.possible{
+font-family: "DM Sans", sans-serif;
+font-size: 48px;
+font-weight: 400;
+line-height: 62.4px;
+color: rgb(0, 0, 0);
+text-align: center;
+width: 80%;
+margin: auto;
+}
+.possible1{
+font-family: "DM Sans", sans-serif;
+font-size: 48px;
+font-weight: 400;
+line-height: 62.4px;
+color: rgb(0, 0, 0);
+text-align: center;
+width: 60%;
+margin: auto;
+}
+
+.middle-about{
+margin-top: 6%;
+}
+
+.Ruth {
+    background-color: #EAF3EE;
+    margin-top: 6%;
+}
+
+.ruth-home {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    padding: 50px 0px;
+
+}
+
+.img-ruth {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.img-ruth img {
+    width: 50%;
+    border-radius: 50%;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.img-ruth h4 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 4px;
+}
+
+.img-ruth span {
+    color: #137547;
+    font-size: 10px;
+}
+
+.content-ruth {
+    width: 45%;
+}
+
+.content-ruth p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button-ruth {
+    margin: 35px 0px;
+}
+
+.button-ruth button {
+    padding: 18px 35px;
+    color: #000000;
+    background-color: #EAF3EE;
+    border: black 2px solid;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 18px;
+    border-radius: 8px;
+    transition: background-color .4s ease, color .4s ease, border .4s ease;
+}
+
+.button-ruth button:hover {
+    background-color: #0E5735;
+    color: white;
+    border: #0E5735 2px solid;
+}
+
+.flex-footer{
+
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+padding: 25px 40px;
+/* background-color: aqua; */
+position: relative;
+}
+
+.flex-footer ul li a{
+color: #000000;
+}
+
+.flex-footer .icon-img{
+width: 5%;
+/* background-color: #0E5735; */
+position: absolute;
+left: 48%;
+}
+.flex-footer .icon-img img{
+width: 100%;
+}
+
+.pre-footer p{
+font-family: "DM Sans", sans-serif;
+font-size: 17px;
+font-weight: 400;
+line-height: 37.8px;
+color: rgb(0, 0, 0);
+}
+
+/* ==========================================================================
+   Responsive Media Queries لصفحة الـ About
+   ========================================================================== */
+
+/* 1. الشاشات المتوسطة (تابلت ولابتوب صغير - أقل من 992px) */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 56px;
+    }
+    .det-home h2, .det1-home h2 {
+        font-size: 32px;
+        line-height: 44px;
+    }
+    .content-ruth p {
+        font-size: 20px;
+    }
+}
+
+/* 2. الشاشات الصغيرة (موبايل وتابلت - أقل من 768px) */
+@media (max-width: 768px) {
+    /* تظبيط الهيدر */
+    .navBar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+    }
+    .navBar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    a {
+        line-height: 30px;
+    }
+    
+    /* جعل السكاشن عمودية بدل العرض */
+    .Dragos-home, .Dragos1-home {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    /* قلب السكشن التاني عشان الصورة تكون فوق الكلام في الموبايل */
+    .Dragos1-home {
+        flex-direction: column-reverse; 
+    }
+
+    .curd-Dragos, .det-home, .curd1-Dragos, .det1-home {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* ضبط حجم الصور */
+    .img-dragos-home, .img1-dragos-home {
+        width: 60%;
+    }
+
+    /* تظبيط الفوتر (إلغاء الـ Absolute عشان ميخربش الدنيا) */
+    .flex-footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .flex-footer .icon-img {
+        position: static;
+        width: 10%;
+    }
+}
+
+/* 3. شاشات الموبايل الضيقة (أقل من 576px) */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 38px;
+    }
+    .possible, .possible1 {
+        font-size: 24px;
+        line-height: 34px;
+        width: 100%;
+    }
+    .img-dragos-home, .img1-dragos-home {
+        width: 80%;
+    }
+    .button-ruth button {
+        width: 100%;
+    }
+}
